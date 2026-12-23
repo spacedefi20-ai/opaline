@@ -6,7 +6,7 @@ if rpm -q fedora-logos; then
     dnf5 swap -y fedora-logos generic-logos
 fi
 
-# ID=fedora est conservé : des outils (dépôts, génération d'ISO) s'appuient dessus.
+# ID garde la valeur de la base (fedora-remix) : des outils (dépôts, génération d'ISO) s'appuient dessus.
 fichier=/usr/lib/os-release
 regler() {
     if grep -q "^$1=" "${fichier}"; then

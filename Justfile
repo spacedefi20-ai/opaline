@@ -308,6 +308,11 @@ _build-bib $target_image $tag $type $config: (_rootful_load_image target_image t
     args+="--use-librepo=True "
     args+="--rootfs=btrfs"
 
+    if [[ "${type}" == "iso" ]]; then
+        sudo podman build --build-arg IMAGE="${target_image}:${tag}" -t localhost/iso-depots -f disk_config/iso-depots.Containerfile disk_config
+        args+=" --build-container localhost/iso-depots"
+    fi
+
     BUILDTMP=$(mktemp -p "${PWD}" -d -t _build-bib.XXXXXXXXXX)
 
     sudo podman run \
