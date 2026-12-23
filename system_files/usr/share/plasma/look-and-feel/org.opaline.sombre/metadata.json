@@ -1,0 +1,12 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [{ "Name": "Projet Opaline" }],
+        "Description": "Bureau Opaline, mode sombre",
+        "Id": "org.opaline.sombre",
+        "License": "Apache-2.0",
+        "Name": "Opaline Sombre",
+        "Version": "0.1"
+    },
+    "X-Plasma-APIVersion": "2"
+}

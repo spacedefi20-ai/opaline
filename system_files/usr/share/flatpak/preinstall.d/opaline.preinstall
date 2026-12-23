@@ -1,0 +1,25 @@
+# Applications installées au premier démarrage connecté
+
+[Flatpak Preinstall org.mozilla.firefox]
+Branch=stable
+IsRuntime=false
+
+[Flatpak Preinstall org.libreoffice.LibreOffice]
+Branch=stable
+IsRuntime=false
+
+[Flatpak Preinstall org.videolan.VLC]
+Branch=stable
+IsRuntime=false
+
+[Flatpak Preinstall org.kde.okular]
+Branch=stable
+IsRuntime=false
+
+[Flatpak Preinstall org.kde.gwenview]
+Branch=stable
+IsRuntime=false
+
+[Flatpak Preinstall org.kde.kcalc]
+Branch=stable
+IsRuntime=false

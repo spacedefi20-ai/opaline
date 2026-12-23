@@ -1,0 +1,12 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [{ "Name": "Projet Opaline" }],
+        "Description": "Bureau Opaline, mode clair",
+        "Id": "org.opaline.clair",
+        "License": "Apache-2.0",
+        "Name": "Opaline Clair",
+        "Version": "0.1"
+    },
+    "X-Plasma-APIVersion": "2"
+}

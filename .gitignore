@@ -1,0 +1,9 @@
+# Clé privée de signature : ne jamais la publier
+cosign.key
+_build_*
+output
+_build-*/**
+*_chunkah_*
+*_rpm-ostree_*
+.pytest_cache
+__pycache__

@@ -1,0 +1,17 @@
+[KDE]
+LookAndFeelPackage=org.opaline.clair
+DefaultLightLookAndFeel=org.opaline.clair
+DefaultDarkLookAndFeel=org.opaline.sombre
+SingleClick=false
+widgetStyle=Breeze
+
+[General]
+AccentColor=10,91,211
+font=Inter,10,-1,5,400,0,0,0,0,0
+menuFont=Inter,10,-1,5,400,0,0,0,0,0
+toolBarFont=Inter,9,-1,5,400,0,0,0,0,0
+smallestReadableFont=Inter,8,-1,5,400,0,0,0,0,0
+fixed=JetBrains Mono,10,-1,5,400,0,0,0,0,0
+
+[Shortcuts]
+Redo=Ctrl+Y; Ctrl+Shift+Z

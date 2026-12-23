@@ -1,0 +1,17 @@
+[Unit]
+Description=Installation des applications de départ d'Opaline
+Documentation=man:flatpak-preinstall(1)
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/flatpak preinstall -y
+RemainAfterExit=true
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=multi-user.target

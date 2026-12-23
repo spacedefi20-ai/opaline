@@ -1,0 +1,21 @@
+# Repris d'Aurora et de Fedora : clavier virtuel, pas de collage au clic du milieu
+[Wayland]
+InputMethod[$e]=/usr/share/applications/org.kde.plasma.keyboard.desktop
+VirtualKeyboardEnabled=true
+EnablePrimarySelection=false
+
+# L'effet verre remplace le flou standard : jamais les deux en même temps
+[Plugins]
+blurEnabled=false
+glassEnabled=true
+
+# Mode « Équilibré » du plan : flou, bords lumineux, pas de réfraction.
+# Valeurs de départ, à régler après mesure sur de vrais PC.
+[Effect-blurplus]
+BlurStrength=5
+DockBlurStrength=5
+DecorationBlurStrength=5
+NoiseStrength=1
+RimGlow=true
+RimWidth=12
+RefractionStrength=0

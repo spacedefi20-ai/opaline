@@ -1,0 +1,9 @@
+[Unit]
+Description=Mise à jour des applications Opaline
+Wants=network-online.target
+After=network-online.target
+ConditionACPower=true
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/flatpak update --system --noninteractive
