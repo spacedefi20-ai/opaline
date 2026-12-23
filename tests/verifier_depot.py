@@ -81,6 +81,8 @@ presentes = sorted(p.stem for p in (RACINE / "build_files").glob("[0-9]*.sh"))
 verifier(etapes == presentes, f"build.sh exécute {etapes}, dossier : {presentes}")
 for p in (RACINE / "disk_config").glob("*.toml"):
     tomllib.loads(p.read_text(encoding="utf-8"))
+disque = tomllib.loads((FICHIERS / "usr/lib/bootc/install/50-opaline.toml").read_text(encoding="utf-8"))
+verifier(disque["install"]["filesystem"]["root"]["type"] == "btrfs", "système de fichiers du disque non défini")
 
 for e in erreurs:
     print("ERREUR", e)

@@ -31,6 +31,7 @@ verifier "catalogue Flathub" grep -q '^GPGKey=' /etc/flatpak/remotes.d/flathub.f
 for unite in rpm-ostreed-automatic.timer opaline-applications.service opaline-maj-applications.timer; do
     verifier "service ${unite}" systemctl is-enabled "${unite}"
 done
+verifier "système de fichiers du disque" bash -c "bootc install print-configuration | grep -q '\"btrfs\"'"
 verifier "nom du système" grep -q '^NAME="Opaline"$' /usr/lib/os-release
 verifier "logos Fedora absents" bash -c '! rpm -q fedora-logos'
 
